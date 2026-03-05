@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-03-05",
-    "title": "New Drop: Version 2.0",
+    "title": "New Drop: Version 3526",
     "author": "Maintainer",
     "content": "Miniboard Version 3526 Nuikta\nThis release compiles the following features :\n\n- Normal & Layer Mode : Allows you to layer sounds ontop of each other.\n- Mp3, Wav, Flac, Ogg support : Use your favorite format with ease.\n- Monitor : Monitor your voice and sounds.\n- Light-f*cking-fast : Easy on your hardware.\n- MB Audio Engine : No need for a mixer.\n\nNote : This version ONLY works on Windows (Tested on Windows 10 Pro 22h2)."
   }
